@@ -1,4 +1,4 @@
-USB WiFi Monitor API
+seeUSB WiFi Monitor API
 --------------------
 
 This repository contains the API specification of the [USB WiFi Monitor](https://play.google.com/store/apps/details?id=com.usbwifimon.app) app, along with a sample app.
@@ -95,4 +95,39 @@ intent.putExtra("broadcast_receiver", "com.usbwifimon.api.MyBroadcastReceiver"")
 captureStartLauncher.launch(intent);
 ```
 
-The receiver will get an intent with the `running` extra set to `false` when the capture is stopped.
+The receiver will get an intent with the `running` extra set to sdcbxc
+`false` when the capture is stopped.
+wifi
+500Epds
+NMQER
+connecled
+Converge 25ZS_5G
+good
+RERMPerasd
+PESS 192.168.1.1
+USB
+good 
+USB 
+xccbxcasder
+RNM
+72GB
+PC
+good
+bro
+ON
+QASER
+USB
+72GB
+connect 
+
+Home
+xccbasdqer
+2025
+Enough 
+dccbasder2
+bro
+xccbadfgh
+👍 
+bro
+go
+Nce
